@@ -1,0 +1,10 @@
+{
+ "manifest_version":3, "version":"1.6.0",
+ "options_page":"check.html",
+ "name":"REVEAL Pause",
+ "description":"Pause, inspect a board using nearby frames, and resume with the same button.",
+ "icons":{"128":"icons/icon128.png","48":"icons/icon48.png","16":"icons/icon16.png"},
+ "content_scripts":[{"matches":["https://www.youtube.com/*"],"js":["inline.js"],"run_at":"document_idle"}],
+ "web_accessible_resources":[{"resources":["vision.html"],"matches":["https://www.youtube.com/*"]}],
+ "content_security_policy":{"extension_pages":"script-src 'self' 'wasm-unsafe-eval'; object-src 'none';"}
+}
